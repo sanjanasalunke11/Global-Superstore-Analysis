@@ -1,0 +1,9 @@
+1. Technology category generated the highest sales and profit.
+
+2. Some regions contributed significantly more sales than others.
+
+3. Sales and Profit show a positive correlation.
+
+4. Higher discounts tend to reduce profit.
+
+5. Monthly sales show fluctuations, indicating seasonal business trends.
